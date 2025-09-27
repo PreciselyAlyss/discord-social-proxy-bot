@@ -1,0 +1,31 @@
+{
+  "name": "discord-social-proxy-bot",
+  "version": "1.0.0",
+  "description": "A Discord bot that automatically converts social media links to embed-friendly proxy versions",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "discord",
+    "bot",
+    "social-media",
+    "proxy",
+    "embed",
+    "twitter",
+    "tiktok",
+    "instagram",
+    "reddit"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "discord.js": "^14.14.1",
+    "dotenv": "^16.3.1"
+  },
+  "engines": {
+    "node": ">=16.9.0"
+  }
+}

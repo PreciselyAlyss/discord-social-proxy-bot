@@ -1,0 +1,51 @@
+{
+  "bot": {
+    "name": "Social Proxy Bot",
+    "description": "Converts social media links to embed-friendly versions",
+    "version": "1.0.0"
+  },
+  "features": {
+    "enabled": true,
+    "rateLimiting": {
+      "enabled": true,
+      "maxResponsesPerMinute": 5,
+      "maxResponsesPerUser": 3
+    },
+    "ignoreBots": true,
+    "ignoreSelf": true
+  },
+  "platforms": {
+    "tiktok": {
+      "enabled": true,
+      "domains": ["tiktok.com", "www.tiktok.com", "m.tiktok.com", "vm.tiktok.com"],
+      "proxyDomain": "vxtiktok.com"
+    },
+    "twitter": {
+      "enabled": true,
+      "domains": ["twitter.com", "www.twitter.com", "mobile.twitter.com", "x.com", "www.x.com"],
+      "proxyDomain": "vxtwitter.com"
+    },
+    "instagram": {
+      "enabled": true,
+      "domains": ["instagram.com", "www.instagram.com", "m.instagram.com"],
+      "proxyDomain": "ddinstagram.com"
+    },
+    "reddit": {
+      "enabled": true,
+      "domains": ["reddit.com", "www.reddit.com", "m.reddit.com", "old.reddit.com"],
+      "proxyDomain": "rxddit.com"
+    }
+  },
+  "messages": {
+    "responseTemplate": "🔗 Embed-friendly links:",
+    "errorMessage": "❌ Sorry, I couldn't process that link.",
+    "rateLimitMessage": "⏰ Please wait before requesting more conversions."
+  },
+  "permissions": {
+    "requiredPermissions": [
+      "ViewChannel",
+      "SendMessages",
+      "ReadMessageHistory"
+    ]
+  }
+}
